@@ -148,14 +148,19 @@
 
           <!-- Mapa + Redes -->
           <div class="contact-side" data-animate>
-            <div class="map-placeholder">
-              <div class="map-inner">
-                <i class="fas fa-map-marker-alt"></i>
-                <h3>LUMIÈRE Cosmetics</h3>
-                <p>Rua da Beleza, 42<br/>1250-100 Lisboa</p>
-                <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-gold btn-sm">Ver no Google Maps</a>
-              </div>
-            </div>
+            <div id="mapa" style="width:100%; height:400px;"></div>
+
+<script>
+function initMap() {
+  const local = { lat: -8.8383, lng: 13.2344 }; // ajusta as coordenadas
+  const map = new google.maps.Map(document.getElementById("mapa"), {
+    zoom: 15,
+    center: local,
+  });
+  new google.maps.Marker({ position: local, map: map });
+}
+</script>
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDgWgciRSHjLTXnzgrBKM-pXAT-cUjWVPY&callback=initMap" async defer></script>
             <div class="contact-social">
               <h3>Siga-nos</h3>
               <div class="contact-social-links">
