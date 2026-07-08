@@ -1,0 +1,135 @@
+/* ================================================
+   LUMIÈRE — Mapa do Site
+   ================================================ */
+
+/* ---- Sitemap Grid ---- */
+.sitemap-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-bottom: 72px;
+}
+
+.sitemap-group {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: 0 2px 18px var(--shadow-sm);
+  transition: var(--transition);
+}
+.sitemap-group:hover { box-shadow: 0 10px 40px var(--shadow); }
+
+.sg-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid var(--accent);
+}
+.sg-icon {
+  width: 42px; height: 42px;
+  background: linear-gradient(135deg, var(--accent), #fbe8d8);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1rem;
+  color: var(--secondary);
+  flex-shrink: 0;
+}
+.sg-header h2 { font-family: var(--font-body); font-size: 0.95rem; font-weight: 700; color: var(--primary); letter-spacing: 0.5px; }
+
+.sitemap-group > ul > li { margin-bottom: 8px; }
+.sitemap-group > ul > li > a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--primary);
+  padding: 8px 0;
+  transition: var(--transition);
+}
+.sitemap-group > ul > li > a i { color: var(--secondary); font-size: 0.7rem; }
+.sitemap-group > ul > li > a:hover { color: var(--secondary); padding-left: 6px; }
+
+.sub-list { margin: 4px 0 8px 24px; }
+.sub-list li { margin-bottom: 4px; }
+.sub-list a {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  display: block;
+  padding: 4px 0;
+  transition: var(--transition);
+}
+.sub-list a:hover { color: var(--secondary); padding-left: 4px; }
+
+/* ---- Visual Tree ---- */
+.sitemap-tree { padding-top: 40px; border-top: 1px solid var(--border); }
+.sitemap-tree .section-title { margin-bottom: 36px; }
+
+.tree { overflow-x: auto; padding-bottom: 8px; }
+.tree-root { display: flex; flex-direction: column; align-items: center; }
+
+.tree-node.root-node {
+  background: var(--primary);
+  color: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 16px 32px;
+  margin-bottom: 0;
+  position: relative;
+}
+.tree-node.root-node::after {
+  content: '';
+  position: absolute;
+  bottom: -28px; left: 50%;
+  transform: translateX(-50%);
+  width: 2px; height: 28px;
+  background: var(--border);
+}
+.tree-node.root-node a { color: var(--white); font-weight: 600; display: flex; align-items: center; gap: 8px; }
+.tree-node.root-node a i { color: var(--secondary); }
+
+.tree-branches {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  padding-top: 56px;
+  position: relative;
+}
+.tree-branches::before {
+  content: '';
+  position: absolute;
+  top: 28px; left: 10%; right: 10%;
+  height: 2px;
+  background: var(--border);
+}
+
+.tree-branch {
+  background: var(--white);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px 20px;
+  text-align: center;
+  position: relative;
+  transition: var(--transition);
+}
+.tree-branch::before {
+  content: '';
+  position: absolute;
+  top: -28px; left: 50%;
+  transform: translateX(-50%);
+  width: 2px; height: 28px;
+  background: var(--border);
+}
+.tree-branch:hover { border-color: var(--secondary); box-shadow: 0 4px 16px var(--shadow-sm); transform: translateY(-3px); }
+.tree-branch a { font-size: 0.82rem; font-weight: 600; color: var(--primary); white-space: nowrap; }
+.tree-branch:hover a { color: var(--secondary); }
+.tree-branch.secondary { border-style: dashed; }
+.tree-branch.secondary a { color: var(--text-muted); }
+.tree-branch.error { border-color: #ffcdd2; background: #fff5f5; }
+.tree-branch.error a { color: var(--rose); }
+
+/* ---- Responsive ---- */
+@media (max-width: 1024px) { .sitemap-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px)  { .sitemap-grid { grid-template-columns: 1fr; } }

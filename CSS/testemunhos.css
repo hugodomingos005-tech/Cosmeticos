@@ -1,0 +1,134 @@
+/* ================================================
+   LUMIÈRE — Testemunhos
+   ================================================ */
+
+[data-animate] { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+[data-animate].is-visible { opacity: 1; transform: translateY(0); }
+
+/* ---- Stats ---- */
+.review-stats-section { background: var(--accent); }
+.review-stats {
+  display: flex;
+  align-items: center;
+  gap: 56px;
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 40px 48px;
+  box-shadow: 0 4px 28px var(--shadow-sm);
+}
+.rs-card { text-align: center; flex-shrink: 0; }
+.rs-score {
+  font-family: var(--font-heading);
+  font-size: 3.5rem;
+  color: var(--primary);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+.rs-card p { font-size: 0.85rem; color: var(--text-muted); margin-top: 8px; }
+.rs-bar-wrap { flex: 1; display: flex; flex-direction: column; gap: 10px; }
+.rs-bar-row { display: flex; align-items: center; gap: 12px; font-size: 0.82rem; color: var(--text-muted); }
+.rs-bar-row > span:first-child { width: 36px; flex-shrink: 0; text-align: right; }
+.rs-bar-row > span:last-child  { width: 36px; flex-shrink: 0; }
+.rs-bar {
+  flex: 1; height: 8px;
+  background: var(--border);
+  border-radius: 100px;
+  overflow: hidden;
+}
+.rs-fill { height: 100%; background: var(--secondary); border-radius: 100px; transition: width 1.2s ease; }
+
+/* ---- Testimonials Grid ---- */
+.testi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.testi-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: 0 2px 20px var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  transition: var(--transition);
+  position: relative;
+}
+.testi-card:hover { transform: translateY(-5px); box-shadow: 0 14px 44px var(--shadow); }
+.testi-card.featured {
+  background: var(--primary);
+  grid-column: span 2;
+}
+.testi-card.featured blockquote { color: rgba(255,255,255,.85); }
+
+.testi-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  position: relative;
+}
+.testi-header img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 2px solid var(--accent); }
+.testi-header strong { display: block; font-size: 0.95rem; color: var(--primary); line-height: 1.3; }
+.testi-card.featured .testi-header strong { color: var(--white); }
+.testi-header span   { font-size: 0.75rem; color: var(--text-muted); }
+.testi-card.featured .testi-header span   { color: rgba(255,255,255,.6); }
+
+.stars.small { font-size: 0.75rem; }
+
+.testi-verified {
+  position: absolute;
+  top: 0; right: 0;
+  font-size: 0.68rem;
+  color: var(--secondary);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 700;
+}
+.testi-card.featured .testi-verified { color: rgba(200,169,106,1); }
+
+.testi-card blockquote {
+  font-size: 0.9rem;
+  line-height: 1.82;
+  color: var(--text-muted);
+  font-style: italic;
+  border-left: 3px solid var(--secondary);
+  padding-left: 16px;
+}
+
+.testi-product {
+  font-size: 0.75rem;
+  color: var(--secondary);
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ---- Leave review CTA ---- */
+.leave-review {
+  margin-top: 56px;
+  background: linear-gradient(135deg, var(--accent) 0%, #fbe8dc 100%);
+  border-radius: var(--radius-lg);
+  padding: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+.lr-text h3 { font-size: 1.6rem; color: var(--primary); margin-bottom: 8px; }
+.lr-text p  { font-size: 0.9rem; color: var(--text-muted); max-width: 440px; }
+
+/* ---- Responsive ---- */
+@media (max-width: 1024px) {
+  .testi-grid { grid-template-columns: repeat(2, 1fr); }
+  .testi-card.featured { grid-column: span 2; }
+  .review-stats { flex-direction: column; gap: 28px; }
+}
+@media (max-width: 768px) {
+  .testi-grid { grid-template-columns: 1fr; }
+  .testi-card.featured { grid-column: span 1; }
+  .leave-review { flex-direction: column; text-align: center; padding: 32px 24px; }
+}

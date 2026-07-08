@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Newsletter — LUMIÈRE Cosmetics</title>
+  <meta name="description" content="Subscreva a newsletter LUMIÈRE e receba 15% de desconto, novidades exclusivas e dicas de beleza." />
+  <link rel="stylesheet" href="../CSS/style.css" />
+  <link rel="stylesheet" href="../CSS/newsletter.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="../index.html" class="navbar-logo"><span class="brand">LUMIÈRE</span><span class="tagline">Cosmetics &amp; Beauty</span></a>
+      <nav class="navbar-nav">
+        <a href="../index.html">Início</a><a href="sobre-nos.html">Sobre Nós</a>
+        <a href="produtos.html">Produtos</a><a href="blog.html">Blog</a><a href="contactos.html">Contactos</a>
+      </nav>
+      <div class="navbar-actions">
+        <a href="newsletter.html" class="active"><i class="far fa-envelope"></i></a>
+        <a href="produtos.html"><i class="fas fa-shopping-bag"></i></a>
+      </div>
+      <button class="hamburger" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" role="dialog" aria-modal="true">
+    <button class="mobile-menu-close"><i class="fas fa-times"></i></button>
+    <a href="../index.html">Início</a><a href="sobre-nos.html">Sobre Nós</a><a href="produtos.html">Produtos</a>
+    <a href="galeria.html">Galeria</a><a href="blog.html">Blog</a><a href="contactos.html">Contactos</a>
+  </div>
+
+  <div class="breadcrumb"><div class="container">
+    <nav><a href="../index.html">Início</a><span class="sep">/</span><span class="current">Newsletter</span></nav>
+  </div></div>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="newsletter-hero">
+      <div class="newsletter-hero-bg"></div>
+      <div class="container">
+        <div class="nh-content">
+          <span class="nh-label"><i class="fas fa-gift"></i> Oferta Exclusiva</span>
+          <h1>Junte-se à Família <em>LUMIÈRE</em></h1>
+          <p>Subscreva gratuitamente e receba imediatamente <strong>15% de desconto</strong> na sua primeira compra, além de acesso antecipado a lançamentos, dicas exclusivas de beleza e ofertas especiais para subscritores.</p>
+          <div class="nh-badge-row">
+            <div class="nh-badge"><i class="fas fa-tag"></i><span>15% de Desconto</span></div>
+            <div class="nh-badge"><i class="fas fa-bell"></i><span>Lançamentos em 1.º lugar</span></div>
+            <div class="nh-badge"><i class="fas fa-crown"></i><span>Ofertas VIP</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORM SECTION -->
+    <section class="section newsletter-form-section">
+      <div class="container">
+        <div class="nl-layout">
+
+          <!-- Form -->
+          <div class="nl-form-wrap" data-animate>
+            <div class="section-label" style="justify-content:flex-start;"><span>Subscrição</span></div>
+            <h2 class="section-title" style="text-align:left;">Registe o Seu E-mail</h2>
+            <p style="color:var(--text-muted);margin-bottom:28px;">Junte-se a mais de 50.000 leitores que recebem as melhores novidades de beleza da LUMIÈRE. Sem spam, apenas conteúdo de valor.</p>
+
+            <form class="nl-form" id="newsletterForm" novalidate>
+              <div class="form-group">
+                <label for="nlNome">Nome *</label>
+                <input type="text" id="nlNome" placeholder="O seu primeiro nome" required />
+              </div>
+              <div class="form-group">
+                <label for="nlEmail">E-mail *</label>
+                <input type="email" id="nlEmail" placeholder="o-seu-email@exemplo.com" required />
+              </div>
+
+              <div class="nl-preferences">
+                <h4>Quero receber informação sobre (opcional):</h4>
+                <div class="pref-grid">
+                  <label class="pref-check"><input type="checkbox" checked /><i class="fas fa-seedling"></i> Skincare</label>
+                  <label class="pref-check"><input type="checkbox" checked /><i class="fas fa-magic"></i> Maquilhagem</label>
+                  <label class="pref-check"><input type="checkbox" /><i class="fas fa-spray-can"></i> Fragrâncias</label>
+                  <label class="pref-check"><input type="checkbox" /><i class="fas fa-hand-sparkles"></i> Corpo &amp; Cabelo</label>
+                  <label class="pref-check"><input type="checkbox" checked /><i class="fas fa-percentage"></i> Promoções</label>
+                  <label class="pref-check"><input type="checkbox" /><i class="fas fa-book-open"></i> Artigos Blog</label>
+                </div>
+              </div>
+
+              <div class="form-check">
+                <input type="checkbox" id="nlConsentimento" required />
+                <label for="nlConsentimento">Aceito receber comunicações de marketing da LUMIÈRE e concordo com a <a href="politica-privacidade.html">Política de Privacidade</a>. Posso cancelar a qualquer momento. *</label>
+              </div>
+
+              <button type="submit" class="btn btn-gold btn-nl" id="nlSubmit">
+                <i class="fas fa-envelope-open-text"></i>
+                <span>Subscrever Agora — Grátis!</span>
+              </button>
+
+              <p class="nl-disclaimer">Ao subscrever, receberá o seu código de 15% por e-mail em menos de 5 minutos. Pode cancelar a qualquer momento clicando em "Cancelar subscrição" no rodapé dos nossos e-mails.</p>
+            </form>
+          </div>
+
+          <!-- Benefits -->
+          <div class="nl-benefits" data-animate>
+            <div class="nl-preview">
+              <div class="np-header">
+                <div class="np-logo">LUMIÈRE</div>
+                <span>Newsletter</span>
+              </div>
+              <div class="np-body">
+                <div class="np-subject">✨ O seu código de boas-vindas: LUMIERE15</div>
+                <p>Obrigado por se juntar à família LUMIÈRE! Aqui está o seu desconto de boas-vindas exclusivo:</p>
+                <div class="np-code">LUMIERE15</div>
+                <p class="np-small">Válido por 30 dias. Aplicável a toda a loja online.</p>
+              </div>
+            </div>
+
+            <div class="benefits-list">
+              <h3>O que Receberá</h3>
+              <div class="benefit-item">
+                <div class="bi-icon"><i class="fas fa-percentage"></i></div>
+                <div>
+                  <h4>15% de Desconto Imediato</h4>
+                  <p>Código de desconto exclusivo de boas-vindas, enviado assim que confirmar a subscrição.</p>
+                </div>
+              </div>
+              <div class="benefit-item">
+                <div class="bi-icon"><i class="fas fa-rocket"></i></div>
+                <div>
+                  <h4>Acesso Antecipado a Lançamentos</h4>
+                  <p>Seja a primeira a saber dos novos produtos e tenha acesso exclusivo antes do público geral.</p>
+                </div>
+              </div>
+              <div class="benefit-item">
+                <div class="bi-icon"><i class="fas fa-crown"></i></div>
+                <div>
+                  <h4>Ofertas VIP Exclusivas</h4>
+                  <p>Promoções, sorteios e presentes especiais reservados apenas para subscritores da newsletter.</p>
+                </div>
+              </div>
+              <div class="benefit-item">
+                <div class="bi-icon"><i class="fas fa-lightbulb"></i></div>
+                <div>
+                  <h4>Dicas de Beleza de Especialistas</h4>
+                  <p>Tutoriais, guias de rotina e conselhos da nossa equipa de dermatologistas e especialistas.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Success state (hidden by default) -->
+    <div class="nl-success" id="nlSuccess" style="display:none;">
+      <div class="container">
+        <div class="ns-content">
+          <div class="ns-icon"><i class="fas fa-check"></i></div>
+          <h2>Bem-vinda à Família LUMIÈRE!</h2>
+          <p>O seu código de desconto foi enviado para o seu e-mail. Verifique a sua caixa de entrada (e spam, por precaução).</p>
+          <div class="ns-code">LUMIERE15</div>
+          <a href="produtos.html" class="btn btn-gold">Usar o Desconto Agora <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><span class="logo">LUMIÈRE</span><span class="sub">Cosmetics &amp; Beauty</span>
+          <p>Produtos de beleza premium que combinam ciência e natureza.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Empresa</h4><ul>
+          <li><a href="sobre-nos.html">Sobre Nós</a></li><li><a href="produtos.html">Produtos</a></li>
+          <li><a href="blog.html">Blog</a></li><li><a href="contactos.html">Contactos</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Informação</h4><ul>
+          <li><a href="faq.html">FAQ</a></li><li><a href="politica-privacidade.html">Política de Privacidade</a></li>
+          <li><a href="termos-condicoes.html">Termos e Condições</a></li><li><a href="mapa-site.html">Mapa do Site</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Redes Sociais</h4>
+          <div class="footer-social" style="flex-direction:column;gap:12px;">
+            <a href="#" style="border-radius:var(--radius);width:auto;padding:8px 14px;gap:8px;"><i class="fab fa-instagram"></i> Instagram</a>
+            <a href="#" style="border-radius:var(--radius);width:auto;padding:8px 14px;gap:8px;"><i class="fab fa-facebook-f"></i> Facebook</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>© 2025 LUMIÈRE Cosmetics. Todos os direitos reservados.</span>
+        <div class="footer-bottom-links"><a href="politica-privacidade.html">Privacidade</a><a href="termos-condicoes.html">Termos</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Voltar ao topo"><i class="fas fa-arrow-up"></i></button>
+  <div class="toast" role="alert" aria-live="polite"></div>
+  <script src="../JS/main.js"></script>
+  <script src="../JS/newsletter.js"></script>
+</body>
+</html>

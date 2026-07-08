@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galeria — LUMIÈRE Cosmetics</title>
+  <meta name="description" content="Galeria de fotos LUMIÈRE Cosmetics — inspire-se com os nossos looks, produtos e momentos." />
+  <link rel="stylesheet" href="../CSS/style.css" />
+  <link rel="stylesheet" href="../CSS/galeria.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="../index.html" class="navbar-logo"><span class="brand">LUMIÈRE</span><span class="tagline">Cosmetics &amp; Beauty</span></a>
+      <nav class="navbar-nav">
+        <a href="../index.html">Início</a><a href="sobre-nos.html">Sobre Nós</a>
+        <a href="produtos.html">Produtos</a><a href="galeria.html" class="active">Galeria</a>
+        <a href="blog.html">Blog</a><a href="contactos.html">Contactos</a>
+      </nav>
+      <div class="navbar-actions">
+        <a href="newsletter.html" title="Newsletter"><i class="far fa-envelope"></i></a>
+        <a href="produtos.html" title="Loja"><i class="fas fa-shopping-bag"></i></a>
+      </div>
+      <button class="hamburger" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" role="dialog" aria-modal="true">
+    <button class="mobile-menu-close"><i class="fas fa-times"></i></button>
+    <a href="../index.html">Início</a><a href="sobre-nos.html">Sobre Nós</a><a href="produtos.html">Produtos</a>
+    <a href="galeria.html">Galeria</a><a href="testemunhos.html">Testemunhos</a><a href="blog.html">Blog</a>
+    <a href="faq.html">FAQ</a><a href="contactos.html">Contactos</a>
+  </div>
+
+  <div class="breadcrumb"><div class="container">
+    <nav><a href="../index.html">Início</a><span class="sep">/</span><span class="current">Galeria</span></nav>
+  </div></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="section-label"><span>Portefólio</span></div>
+        <h1>Galeria de Inspiração</h1>
+        <p>Descubra o universo visual LUMIÈRE — looks, bastidores e a beleza em cada detalhe.</p>
+      </div>
+    </section>
+
+    <section class="section gallery-section">
+      <div class="container">
+
+        <!-- Filtros -->
+        <div class="gallery-filters">
+          <button class="gal-filter active" data-gal="all">Todos</button>
+          <button class="gal-filter" data-gal="skincare">Skincare</button>
+          <button class="gal-filter" data-gal="makeup">Maquilhagem</button>
+          <button class="gal-filter" data-gal="lifestyle">Lifestyle</button>
+          <button class="gal-filter" data-gal="behind">Bastidores</button>
+        </div>
+
+        <!-- Masonry Grid -->
+        <div class="gallery-grid" id="galleryGrid">
+
+          <div class="gal-item" data-gal="skincare">
+            <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600&auto=format&fit=crop&q=80" alt="Sérum Skincare" loading="lazy"/>
+            <div class="gal-overlay">
+              <button class="gal-open" data-src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=1200&auto=format&fit=crop&q=90" data-caption="Sérum Vitamina C Iluminador"><i class="fas fa-expand"></i></button>
+              <span>Skincare</span>
+            </div>
+          </div>
+
+          <div class="gal-item tall" data-gal="makeup">
+            <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=600&auto=format&fit=crop&q=80" alt="Paleta maquilhagem" loading="lazy"/>
+            <div class="gal-overlay">
+              <button class="gal-open" data-src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=1200&auto=format&fit=crop&q=90" data-caption="Paleta de Sombras Luxe — 18 cores"><i class="fas fa-expand"></i></button>
+              <span>Maquilhagem</span>
+            </div>
+          </div>
+
+          <div class="gal-item" data-gal="lifestyle">
+            <img src="https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=600&auto=format&fit=crop&q=80" alt="Lifestyle beleza" loading="lazy"/>
+            <div class="gal-overlay">
+              <button class="gal-open" data-src="https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=1200&auto=format&fit=crop&q=90" data-caption="Ritual de beleza matinal"><i class="fas fa-expand"></i></button>
+              <span>Lifestyle</span>
+            </div>
+          </div>
+
+          <div class="gal-item wide" data-gal="lifestyle">
+            <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=900&auto=format&fit=crop&q=80" alt="Produtos LUMIÈRE" loading="lazy"/>
+            <div class="gal-overlay">
+              <button class="gal-open" data-src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=1400&auto=format&fit=crop&q=90" data-caption="Coleção LUMIÈRE 2025"><i class="fas fa-expand"></i></button>
+              <span>Lifestyle</span>
+            </div>
+          </div>
+
+          <div class="gal-item" data-gal="makeup">
+            <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600&auto=format&fit=crop&q=80" alt="Maquilhagem olhos" loading="lazy"/>
+            <div class="gal-overlay">
+              <button class="gal-open" data-src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=1200&auto=format&fit=crop&q=90" data-caption="Look smokey eye com Paleta Luxe"><i class="fas fa-expand"></i></button>
+              <span>Maquilhagem</span>
+            </div>
+          </div>
+
+          <div class="gal-item" data-gal="skincare">
+            <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=600&auto=format&fit=crop&q=80" alt="Creme skincare" loading="lazy"/>
+            <div class="gal-overlay">
+              <button class="gal-open" data-src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=1200&auto=format&fit=crop&q=90" data-caption="Creme Anti-Envelhecimento Gold"><i class="fas fa-expand"></i></button>
+              <span>Skincare</span>
+            </div>
+          </div>
+
+          <div class="gal-item tall" data-gal="behind">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&auto=format&fit=crop&q=80" alt="Equipa LUMIÈRE" loading="lazy"/>
+            <div class="gal-overlay">
+              <button class="gal-open" data-src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=1200&auto=format&fit=crop&q=90" data-caption="A nossa equipa em laboratório"><i class="fas fa-expand"></i></button>
+              <span>Bastidores</span>
+            </div>
+          </div>
+
+          <div class="gal-item" data-gal="makeup">
+            <img src="https://images.unsplash.com/photo-1586495777744-4e6232bf2177?w=600&auto=format&fit=crop&q=80" alt="Batom rouge" loading="lazy"/>
+            <div class="gal-overlay">
+              <button class="gal-open" data-src="https://images.unsplash.com/photo-1586495777744-4e6232bf2177?w=1200&auto=format&fit=crop&q=90" data-caption="Batom Velvet Rouge — Nº 07"><i class="fas fa-expand"></i></button>
+              <span>Maquilhagem</span>
+            </div>
+          </div>
+
+          <div class="gal-item" data-gal="lifestyle">
+            <img src="https://images.unsplash.com/photo-1590439471364-192aa70c0b53?w=600&auto=format&fit=crop&q=80" alt="Perfume lifestyle" loading="lazy"/>
+            <div class="gal-overlay">
+              <button class="gal-open" data-src="https://images.unsplash.com/photo-1590439471364-192aa70c0b53?w=1200&auto=format&fit=crop&q=90" data-caption="Eau de Parfum Lumière Rose"><i class="fas fa-expand"></i></button>
+              <span>Lifestyle</span>
+            </div>
+          </div>
+
+          <div class="gal-item wide" data-gal="behind">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=900&auto=format&fit=crop&q=80" alt="Laboratório" loading="lazy"/>
+            <div class="gal-overlay">
+              <button class="gal-open" data-src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=1400&auto=format&fit=crop&q=90" data-caption="Laboratório de Formulação LUMIÈRE"><i class="fas fa-expand"></i></button>
+              <span>Bastidores</span>
+            </div>
+          </div>
+
+          <div class="gal-item" data-gal="skincare">
+            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600&auto=format&fit=crop&q=80" alt="Rotina skincare" loading="lazy"/>
+            <div class="gal-overlay">
+              <button class="gal-open" data-src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=1200&auto=format&fit=crop&q=90" data-caption="Rotina completa de skincare matinal"><i class="fas fa-expand"></i></button>
+              <span>Skincare</span>
+            </div>
+          </div>
+
+          <div class="gal-item" data-gal="lifestyle">
+            <img src="https://images.unsplash.com/photo-1567721913486-6585f069b3e9?w=600&auto=format&fit=crop&q=80" alt="Óleo corporal" loading="lazy"/>
+            <div class="gal-overlay">
+              <button class="gal-open" data-src="https://images.unsplash.com/photo-1567721913486-6585f069b3e9?w=1200&auto=format&fit=crop&q=90" data-caption="Óleo de Argão Premium — cuidados corporais"><i class="fas fa-expand"></i></button>
+              <span>Lifestyle</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagem ampliada">
+    <button class="lb-close" id="lbClose" aria-label="Fechar"><i class="fas fa-times"></i></button>
+    <button class="lb-arrow lb-prev" id="lbPrev" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+    <button class="lb-arrow lb-next" id="lbNext" aria-label="Próximo"><i class="fas fa-chevron-right"></i></button>
+    <div class="lb-content">
+      <img src="" alt="" id="lbImg" />
+      <p class="lb-caption" id="lbCaption"></p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo">LUMIÈRE</span><span class="sub">Cosmetics &amp; Beauty</span>
+          <p>Produtos de beleza premium que combinam ciência e natureza.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Empresa</h4><ul>
+          <li><a href="sobre-nos.html">Sobre Nós</a></li><li><a href="blog.html">Blog</a></li>
+          <li><a href="galeria.html">Galeria</a></li><li><a href="contactos.html">Contactos</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Informação</h4><ul>
+          <li><a href="faq.html">FAQ</a></li><li><a href="politica-privacidade.html">Política de Privacidade</a></li>
+          <li><a href="termos-condicoes.html">Termos e Condições</a></li><li><a href="mapa-site.html">Mapa do Site</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Newsletter</h4>
+          <form class="footer-newsletter-form">
+            <input type="email" placeholder="O seu e-mail" required /><button type="submit">Subscrever</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 LUMIÈRE Cosmetics. Todos os direitos reservados.</span>
+        <div class="footer-bottom-links">
+          <a href="politica-privacidade.html">Privacidade</a><a href="termos-condicoes.html">Termos</a><a href="mapa-site.html">Mapa do Site</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Voltar ao topo"><i class="fas fa-arrow-up"></i></button>
+  <div class="toast" role="alert" aria-live="polite"></div>
+  <script src="../JS/main.js"></script>
+  <script src="../JS/galeria.js"></script>
+</body>
+</html>

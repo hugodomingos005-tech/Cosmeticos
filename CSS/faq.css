@@ -1,0 +1,162 @@
+/* ================================================
+   LUMIÈRE — FAQ
+   ================================================ */
+
+/* ---- Search ---- */
+.faq-search {
+  position: relative;
+  max-width: 520px;
+  margin: 28px auto 0;
+}
+.faq-search i {
+  position: absolute;
+  left: 18px; top: 50%;
+  transform: translateY(-50%);
+  color: var(--secondary);
+  font-size: 0.9rem;
+}
+.faq-search input {
+  width: 100%;
+  padding: 14px 20px 14px 48px;
+  border-radius: 100px;
+  border: 2px solid rgba(255,255,255,.5);
+  background: rgba(255,255,255,.9);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--text);
+  outline: none;
+  transition: var(--transition);
+  box-shadow: 0 8px 32px rgba(42,31,45,.12);
+}
+.faq-search input:focus { border-color: var(--secondary); box-shadow: 0 8px 40px rgba(42,31,45,.18); }
+
+/* ---- Layout ---- */
+.faq-layout {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 52px;
+  align-items: start;
+}
+
+/* ---- Category nav ---- */
+.faq-cats {
+  position: sticky;
+  top: 90px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  box-shadow: 0 2px 18px var(--shadow-sm);
+}
+.faq-cat-btn {
+  padding: 10px 16px;
+  text-align: left;
+  border: none;
+  background: transparent;
+  font-family: var(--font-body);
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  cursor: pointer;
+  border-radius: var(--radius);
+  transition: var(--transition);
+}
+.faq-cat-btn:hover  { background: var(--accent); color: var(--primary); }
+.faq-cat-btn.active { background: var(--primary); color: var(--white); }
+
+/* ---- FAQ Groups ---- */
+.faq-group        { display: none; }
+.faq-group.active { display: block; }
+.faq-group-title {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  color: var(--primary);
+  margin-bottom: 24px;
+}
+
+/* ---- Accordion ---- */
+.accordion {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  margin-bottom: 12px;
+  box-shadow: 0 2px 14px var(--shadow-sm);
+  overflow: hidden;
+  transition: var(--transition);
+}
+.accordion:hover { box-shadow: 0 6px 28px var(--shadow); }
+.accordion.open  { box-shadow: 0 8px 32px var(--shadow); }
+
+.accordion-head {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 22px 28px;
+  background: none;
+  border: none;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--primary);
+  text-align: left;
+  cursor: pointer;
+  transition: var(--transition);
+}
+.accordion-head:hover { background: var(--accent); }
+.accordion.open .accordion-head { background: var(--primary); color: var(--white); }
+.accordion-head i {
+  flex-shrink: 0;
+  font-size: 0.8rem;
+  color: var(--secondary);
+  transition: transform 0.3s ease;
+}
+.accordion.open .accordion-head i { transform: rotate(180deg); color: var(--secondary); }
+
+.accordion-body {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s cubic-bezier(0.4,0,0.2,1), padding 0.3s ease;
+}
+.accordion-body.open { max-height: 400px; padding: 0 28px 24px; }
+.accordion-body p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.85;
+}
+.accordion-body a { color: var(--secondary); text-decoration: underline; }
+
+/* ---- Contact CTA ---- */
+.faq-contact-cta {
+  margin-top: 56px;
+  background: linear-gradient(135deg, var(--primary) 0%, #3d2840 100%);
+  border-radius: var(--radius-lg);
+  padding: 48px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  color: var(--white);
+}
+.fcc-icon {
+  width: 72px; height: 72px;
+  background: rgba(200,169,106,.2);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.8rem;
+  color: var(--secondary);
+  flex-shrink: 0;
+}
+.fcc-text { flex: 1; }
+.fcc-text h3 { font-size: 1.4rem; margin-bottom: 8px; }
+.fcc-text p  { color: rgba(255,255,255,.7); font-size: 0.9rem; }
+.fcc-actions { display: flex; gap: 12px; flex-shrink: 0; }
+
+/* ---- Responsive ---- */
+@media (max-width: 768px) {
+  .faq-layout { grid-template-columns: 1fr; }
+  .faq-cats { position: static; flex-direction: row; flex-wrap: wrap; }
+  .faq-contact-cta { flex-direction: column; text-align: center; }
+  .fcc-actions { flex-wrap: wrap; justify-content: center; }
+}

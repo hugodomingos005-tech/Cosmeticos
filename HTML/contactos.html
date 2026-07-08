@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contactos — LUMIÈRE Cosmetics</title>
+  <meta name="description" content="Entre em contacto com a equipa LUMIÈRE Cosmetics. Estamos aqui para ajudar." />
+  <link rel="stylesheet" href="../CSS/style.css" />
+  <link rel="stylesheet" href="../CSS/contactos.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="../index.html" class="navbar-logo"><span class="brand">LUMIÈRE</span><span class="tagline">Cosmetics &amp; Beauty</span></a>
+      <nav class="navbar-nav">
+        <a href="../index.html">Início</a><a href="sobre-nos.html">Sobre Nós</a>
+        <a href="produtos.html">Produtos</a><a href="galeria.html">Galeria</a>
+        <a href="blog.html">Blog</a><a href="contactos.html" class="active">Contactos</a>
+      </nav>
+      <div class="navbar-actions">
+        <a href="newsletter.html"><i class="far fa-envelope"></i></a>
+        <a href="produtos.html"><i class="fas fa-shopping-bag"></i></a>
+      </div>
+      <button class="hamburger" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" role="dialog" aria-modal="true">
+    <button class="mobile-menu-close"><i class="fas fa-times"></i></button>
+    <a href="../index.html">Início</a><a href="sobre-nos.html">Sobre Nós</a><a href="produtos.html">Produtos</a>
+    <a href="galeria.html">Galeria</a><a href="testemunhos.html">Testemunhos</a><a href="blog.html">Blog</a>
+    <a href="faq.html">FAQ</a><a href="contactos.html">Contactos</a>
+  </div>
+
+  <div class="breadcrumb"><div class="container">
+    <nav><a href="../index.html">Início</a><span class="sep">/</span><span class="current">Contactos</span></nav>
+  </div></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="section-label"><span>Fale Connosco</span></div>
+        <h1>Entre em Contacto</h1>
+        <p>A nossa equipa está disponível para responder a todas as suas perguntas. Esperamos saber de si!</p>
+      </div>
+    </section>
+
+    <!-- Info Cards -->
+    <section class="section-sm contact-info-section bg-accent">
+      <div class="container">
+        <div class="contact-info-grid">
+          <div class="ci-card">
+            <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <h3>Morada</h3>
+            <p>Rua da Beleza, 42, 3.º Dto.<br/>1250-100 Lisboa, Portugal</p>
+          </div>
+          <div class="ci-card">
+            <div class="ci-icon"><i class="fas fa-phone-alt"></i></div>
+            <h3>Telefone</h3>
+            <p>+351 21 000 0000</p>
+            <span>Seg–Sex: 9h–18h</span>
+          </div>
+          <div class="ci-card">
+            <div class="ci-icon"><i class="far fa-envelope"></i></div>
+            <h3>E-mail</h3>
+            <p><a href="mailto:geral@lumiere.pt">geral@lumiere.pt</a></p>
+            <span>Resposta em 24h úteis</span>
+          </div>
+          <div class="ci-card">
+            <div class="ci-icon"><i class="fab fa-whatsapp"></i></div>
+            <h3>WhatsApp</h3>
+            <p>+351 91 000 0000</p>
+            <span>Seg–Sáb: 9h–20h</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formulário + Mapa -->
+    <section class="section contact-main">
+      <div class="container">
+        <div class="contact-grid">
+
+          <!-- Formulário -->
+          <div class="contact-form-wrap" data-animate>
+            <div class="section-label" style="justify-content:flex-start;"><span>Mensagem</span></div>
+            <h2 class="section-title" style="text-align:left;">Envie-nos uma Mensagem</h2>
+            <p style="color:var(--text-muted);margin-bottom:32px;">Preencha o formulário abaixo e entraremos em contacto o mais brevemente possível.</p>
+
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="nome">Nome Completo *</label>
+                  <input type="text" id="nome" name="nome" placeholder="O seu nome" required />
+                  <span class="field-error" id="nomeErr">Por favor introduza o seu nome.</span>
+                </div>
+                <div class="form-group">
+                  <label for="email">E-mail *</label>
+                  <input type="email" id="email" name="email" placeholder="O seu e-mail" required />
+                  <span class="field-error" id="emailErr">Por favor introduza um e-mail válido.</span>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="telefone">Telefone</label>
+                  <input type="tel" id="telefone" name="telefone" placeholder="+351 9X XXX XXXX" />
+                </div>
+                <div class="form-group">
+                  <label for="assunto">Assunto *</label>
+                  <select id="assunto" name="assunto" required>
+                    <option value="">Selecione um assunto</option>
+                    <option>Informações sobre produtos</option>
+                    <option>Encomendas &amp; Entregas</option>
+                    <option>Devoluções &amp; Trocas</option>
+                    <option>Parcerias &amp; Imprensa</option>
+                    <option>Sugestão ou Reclamação</option>
+                    <option>Outro</option>
+                  </select>
+                  <span class="field-error" id="assuntoErr">Por favor selecione um assunto.</span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="mensagem">Mensagem *</label>
+                <textarea id="mensagem" name="mensagem" rows="6" placeholder="Escreva a sua mensagem aqui..." required></textarea>
+                <span class="field-error" id="mensagemErr">Por favor escreva a sua mensagem.</span>
+              </div>
+              <div class="form-check">
+                <input type="checkbox" id="privacidade" name="privacidade" required />
+                <label for="privacidade">Aceito a <a href="politica-privacidade.html">Política de Privacidade</a> e consinto o tratamento dos meus dados para fins de contacto. *</label>
+              </div>
+              <button type="submit" class="btn btn-primary" id="contactSubmit">
+                <span>Enviar Mensagem</span>
+                <i class="fas fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+
+          <!-- Mapa + Redes -->
+          <div class="contact-side" data-animate>
+            <div class="map-placeholder">
+              <div class="map-inner">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>LUMIÈRE Cosmetics</h3>
+                <p>Rua da Beleza, 42<br/>1250-100 Lisboa</p>
+                <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-gold btn-sm">Ver no Google Maps</a>
+              </div>
+            </div>
+            <div class="contact-social">
+              <h3>Siga-nos</h3>
+              <div class="contact-social-links">
+                <a href="#" class="cs-link" aria-label="Instagram">
+                  <i class="fab fa-instagram"></i>
+                  <span>@lumiere.cosmetics</span>
+                </a>
+                <a href="#" class="cs-link" aria-label="Facebook">
+                  <i class="fab fa-facebook-f"></i>
+                  <span>LUMIÈRE Cosmetics</span>
+                </a>
+                <a href="#" class="cs-link" aria-label="Pinterest">
+                  <i class="fab fa-pinterest-p"></i>
+                  <span>lumiere_cosmetics</span>
+                </a>
+                <a href="#" class="cs-link" aria-label="YouTube">
+                  <i class="fab fa-youtube"></i>
+                  <span>LUMIÈRE Beauty Channel</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><span class="logo">LUMIÈRE</span><span class="sub">Cosmetics &amp; Beauty</span>
+          <p>Produtos de beleza premium que combinam ciência e natureza.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Empresa</h4><ul>
+          <li><a href="sobre-nos.html">Sobre Nós</a></li><li><a href="blog.html">Blog</a></li>
+          <li><a href="galeria.html">Galeria</a></li><li><a href="contactos.html">Contactos</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Informação</h4><ul>
+          <li><a href="faq.html">FAQ</a></li><li><a href="politica-privacidade.html">Política de Privacidade</a></li>
+          <li><a href="termos-condicoes.html">Termos e Condições</a></li><li><a href="mapa-site.html">Mapa do Site</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Newsletter</h4>
+          <form class="footer-newsletter-form"><input type="email" placeholder="O seu e-mail" required /><button type="submit">Subscrever</button></form>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>© 2025 LUMIÈRE Cosmetics. Todos os direitos reservados.</span>
+        <div class="footer-bottom-links"><a href="politica-privacidade.html">Privacidade</a><a href="termos-condicoes.html">Termos</a><a href="mapa-site.html">Mapa do Site</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Voltar ao topo"><i class="fas fa-arrow-up"></i></button>
+  <div class="toast" role="alert" aria-live="polite"></div>
+  <script src="../JS/main.js"></script>
+  <script src="../JS/contactos.js"></script>
+</body>
+</html>

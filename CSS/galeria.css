@@ -1,0 +1,180 @@
+/* ================================================
+   LUMIÈRE — Galeria
+   ================================================ */
+
+/* ---- Filtros ---- */
+.gallery-filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 36px;
+}
+.gal-filter {
+  padding: 9px 22px;
+  border-radius: 100px;
+  border: 2px solid var(--border);
+  background: transparent;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: var(--transition);
+}
+.gal-filter:hover  { border-color: var(--secondary); color: var(--secondary); }
+.gal-filter.active { background: var(--primary); border-color: var(--primary); color: var(--white); }
+
+/* ---- Masonry Grid ---- */
+.gallery-grid {
+  columns: 4 280px;
+  gap: 16px;
+}
+
+.gal-item {
+  break-inside: avoid;
+  margin-bottom: 16px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  transition: var(--transition);
+}
+.gal-item:hover { transform: scale(1.01); box-shadow: 0 12px 40px var(--shadow-md); }
+.gal-item.hidden { display: none; }
+
+.gal-item img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.gal-item:hover img { transform: scale(1.05); }
+
+/* Tall & wide modifiers for visual interest */
+.gal-item.tall img { aspect-ratio: 3/4; }
+.gal-item img      { aspect-ratio: 1; }
+
+.gal-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(42,31,45,.75) 0%, rgba(42,31,45,.2) 50%, transparent 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 20px;
+  gap: 8px;
+  opacity: 0;
+  transition: var(--transition);
+}
+.gal-item:hover .gal-overlay { opacity: 1; }
+
+.gal-open {
+  background: rgba(255,255,255,.15);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,255,255,.4);
+  color: var(--white);
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: var(--transition);
+  margin-bottom: 6px;
+}
+.gal-open:hover { background: var(--secondary); border-color: var(--secondary); }
+
+.gal-overlay span {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,.8);
+  background: rgba(200,169,106,.35);
+  padding: 4px 12px;
+  border-radius: 100px;
+}
+
+/* ================================================
+   LIGHTBOX
+   ================================================ */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(10,6,12,.94);
+  backdrop-filter: blur(8px);
+  z-index: 9000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.35s ease, visibility 0.35s ease;
+}
+.lightbox.open { opacity: 1; visibility: visible; }
+
+.lb-close {
+  position: absolute;
+  top: 24px; right: 28px;
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.2);
+  color: var(--white);
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: var(--transition);
+}
+.lb-close:hover { background: var(--secondary); border-color: var(--secondary); }
+
+.lb-arrow {
+  position: absolute;
+  top: 50%; transform: translateY(-50%);
+  background: rgba(255,255,255,.1);
+  border: 1px solid rgba(255,255,255,.2);
+  color: var(--white);
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: var(--transition);
+}
+.lb-arrow:hover { background: var(--secondary); border-color: var(--secondary); }
+.lb-prev { left: 24px; }
+.lb-next { right: 24px; }
+
+.lb-content {
+  max-width: 90vw;
+  max-height: 90vh;
+  text-align: center;
+}
+.lb-content img {
+  max-width: 100%;
+  max-height: 80vh;
+  object-fit: contain;
+  border-radius: var(--radius);
+  box-shadow: 0 20px 80px rgba(0,0,0,.6);
+}
+.lb-caption {
+  margin-top: 14px;
+  font-size: 0.9rem;
+  color: rgba(255,255,255,.7);
+  font-style: italic;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 768px) {
+  .gallery-grid { columns: 2 160px; }
+  .lb-arrow { width: 40px; height: 40px; font-size: 0.85rem; }
+  .lb-prev { left: 10px; }
+  .lb-next { right: 10px; }
+}
+@media (max-width: 480px) {
+  .gallery-grid { columns: 2 120px; gap: 8px; }
+  .gal-item { margin-bottom: 8px; }
+}

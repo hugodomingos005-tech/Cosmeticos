@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUMIÈRE Cosmetics — Beleza que Ilumina</title>
+  <meta name="description" content="Descubra a coleção exclusiva LUMIÈRE: produtos de beleza premium que realçam a sua essência natural." />
+  <link rel="stylesheet" href="CSS/style.css" />
+  <link rel="stylesheet" href="CSS/home.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="navbar-logo">
+        <span class="brand">LUMIÈRE</span>
+        <span class="tagline">Cosmetics &amp; Beauty</span>
+      </a>
+      <nav class="navbar-nav">
+        <a href="index.html" class="active">Início</a>
+        <a href="HTML/sobre-nos.html">Sobre Nós</a>
+        <a href="HTML/produtos.html">Produtos</a>
+        <a href="HTML/galeria.html">Galeria</a>
+        <a href="HTML/blog.html">Blog</a>
+        <a href="HTML/contactos.html">Contactos</a>
+      </nav>
+      <div class="navbar-actions">
+        <a href="HTML/newsletter.html" title="Newsletter"><i class="far fa-envelope"></i></a>
+        <a href="HTML/produtos.html" title="Loja"><i class="fas fa-shopping-bag"></i></a>
+      </div>
+      <button class="hamburger" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu principal">
+    <button class="mobile-menu-close" aria-label="Fechar menu"><i class="fas fa-times"></i></button>
+    <a href="index.html">Início</a>
+    <a href="HTML/sobre-nos.html">Sobre Nós</a>
+    <a href="HTML/produtos.html">Produtos</a>
+    <a href="HTML/galeria.html">Galeria</a>
+    <a href="HTML/testemunhos.html">Testemunhos</a>
+    <a href="HTML/blog.html">Blog</a>
+    <a href="HTML/faq.html">FAQ</a>
+    <a href="HTML/contactos.html">Contactos</a>
+  </div>
+
+  <main>
+
+    <!-- ====== HERO ====== -->
+    <section class="hero" id="hero">
+      <div class="hero-slides">
+        <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=1400&auto=format&fit=crop&q=80');">
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <span class="hero-label">Nova Coleção 2025</span>
+            <h1>Beleza que <em>Ilumina</em>,<br/>Confiança que Inspira</h1>
+            <p>Produtos de luxo formulados com ingredientes naturais para realçar a sua beleza única.</p>
+            <div class="gap-actions">
+              <a href="HTML/produtos.html" class="btn btn-gold">Explorar Coleção</a>
+              <a href="HTML/sobre-nos.html" class="btn btn-white">Conheça-nos</a>
+            </div>
+          </div>
+        </div>
+        <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=1400&auto=format&fit=crop&q=80');">
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <span class="hero-label">Skincare Premium</span>
+            <h1>Cuide da Sua Pele<br/>com <em>Elegância</em></h1>
+            <p>Sérum, hidratantes e tratamentos formulados por dermatologistas para uma pele radiante.</p>
+            <div class="gap-actions">
+              <a href="HTML/produtos.html" class="btn btn-gold">Ver Skincare</a>
+              <a href="HTML/galeria.html" class="btn btn-white">Ver Galeria</a>
+            </div>
+          </div>
+        </div>
+        <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=1400&auto=format&fit=crop&q=80');">
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <span class="hero-label">Maquilhagem Luxe</span>
+            <h1>Expresse a Sua<br/><em>Arte</em> Interior</h1>
+            <p>Paletas, batons e bases de longa duração para um look perfeito em qualquer ocasião.</p>
+            <div class="gap-actions">
+              <a href="HTML/produtos.html" class="btn btn-gold">Descobrir Agora</a>
+              <a href="HTML/newsletter.html" class="btn btn-white">Receber Novidades</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-controls">
+        <button class="hero-dot active" data-slide="0" aria-label="Slide 1"></button>
+        <button class="hero-dot" data-slide="1" aria-label="Slide 2"></button>
+        <button class="hero-dot" data-slide="2" aria-label="Slide 3"></button>
+      </div>
+      <button class="hero-arrow prev" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+      <button class="hero-arrow next" aria-label="Próximo"><i class="fas fa-chevron-right"></i></button>
+      <div class="hero-scroll-hint"><span>Scroll</span><i class="fas fa-chevron-down"></i></div>
+    </section>
+
+    <!-- ====== CATEGORIAS ====== -->
+    <section class="section categories-section">
+      <div class="container">
+        <div class="section-label"><span>Colecções</span></div>
+        <h2 class="section-title">Explore por Categoria</h2>
+        <p class="section-subtitle">De skincare a maquilhagem, descubra o universo completo de produtos LUMIÈRE.</p>
+        <div class="categories-grid">
+          <a href="HTML/produtos.html?cat=skincare" class="cat-card" data-animate>
+            <div class="cat-img" style="background-image: url('https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600&auto=format&fit=crop&q=80');"></div>
+            <div class="cat-body">
+              <span class="badge badge-gold">Skincare</span>
+              <h3>Cuidados de Pele</h3>
+              <p>Sérum, hidratantes e tratamentos premium</p>
+              <span class="cat-link">Ver Produtos <i class="fas fa-arrow-right"></i></span>
+            </div>
+          </a>
+          <a href="HTML/produtos.html?cat=makeup" class="cat-card featured" data-animate>
+            <div class="cat-img" style="background-image: url('https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=600&auto=format&fit=crop&q=80');"></div>
+            <div class="cat-body">
+              <span class="badge badge-rose">Maquilhagem</span>
+              <h3>Maquilhagem Luxe</h3>
+              <p>Batons, paletas e bases de alta durabilidade</p>
+              <span class="cat-link">Ver Produtos <i class="fas fa-arrow-right"></i></span>
+            </div>
+          </a>
+          <a href="HTML/produtos.html?cat=fragrance" class="cat-card" data-animate>
+            <div class="cat-img" style="background-image: url('https://images.unsplash.com/photo-1541643600914-78b084683702?w=600&auto=format&fit=crop&q=80');"></div>
+            <div class="cat-body">
+              <span class="badge badge-primary">Fragrâncias</span>
+              <h3>Perfumes &amp; Aromas</h3>
+              <p>Fragrâncias exclusivas para cada momento</p>
+              <span class="cat-link">Ver Produtos <i class="fas fa-arrow-right"></i></span>
+            </div>
+          </a>
+          <a href="HTML/produtos.html?cat=body" class="cat-card" data-animate>
+            <div class="cat-img" style="background-image: url('https://images.unsplash.com/photo-1567721913486-6585f069b3e9?w=600&auto=format&fit=crop&q=80');"></div>
+            <div class="cat-body">
+              <span class="badge badge-gold">Corpo</span>
+              <h3>Cuidados Corporais</h3>
+              <p>Óleos, esfoliantes e loções nutritivas</p>
+              <span class="cat-link">Ver Produtos <i class="fas fa-arrow-right"></i></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== NOVIDADES ====== -->
+    <section class="section products-section bg-accent">
+      <div class="container">
+        <div class="section-label"><span>Novidades</span></div>
+        <h2 class="section-title">Chegadas Recentes</h2>
+        <p class="section-subtitle">Os nossos produtos mais recentes, desenvolvidos com tecnologia de ponta e ingredientes selecionados.</p>
+        <div class="products-grid">
+
+          <article class="product-card" data-animate>
+            <div class="product-img-wrap">
+              <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400&auto=format&fit=crop&q=80" alt="Sérum Vitamina C" loading="lazy" />
+              <span class="badge badge-new product-badge">Novo</span>
+              <div class="product-actions">
+                <button onclick="showToast('Adicionado ao carrinho!')" title="Adicionar ao carrinho"><i class="fas fa-shopping-bag"></i></button>
+                <button title="Favorito"><i class="far fa-heart"></i></button>
+              </div>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Skincare</span>
+              <h3>Sérum Vitamina C Iluminador</h3>
+              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <div class="product-price">
+                <span class="price-current">€ 45,00</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-animate>
+            <div class="product-img-wrap">
+              <img src="https://images.unsplash.com/photo-1586495777744-4e6232bf2177?w=400&auto=format&fit=crop&q=80" alt="Batom Rouge Velvet" loading="lazy" />
+              <span class="badge badge-rose product-badge">Best Seller</span>
+              <div class="product-actions">
+                <button onclick="showToast('Adicionado ao carrinho!')" title="Adicionar ao carrinho"><i class="fas fa-shopping-bag"></i></button>
+                <button title="Favorito"><i class="far fa-heart"></i></button>
+              </div>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Maquilhagem</span>
+              <h3>Batom Velvet Rouge Nº 07</h3>
+              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <div class="product-price">
+                <span class="price-current">€ 24,00</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-animate>
+            <div class="product-img-wrap">
+              <img src="https://images.unsplash.com/photo-1590439471364-192aa70c0b53?w=400&auto=format&fit=crop&q=80" alt="Perfume Lumière Rose" loading="lazy" />
+              <span class="badge badge-gold product-badge">Premium</span>
+              <div class="product-actions">
+                <button onclick="showToast('Adicionado ao carrinho!')" title="Adicionar ao carrinho"><i class="fas fa-shopping-bag"></i></button>
+                <button title="Favorito"><i class="far fa-heart"></i></button>
+              </div>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Fragrâncias</span>
+              <h3>Eau de Parfum Lumière Rose</h3>
+              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+              <div class="product-price">
+                <span class="price-current">€ 89,00</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-animate>
+            <div class="product-img-wrap">
+              <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=400&auto=format&fit=crop&q=80" alt="Creme Noturno" loading="lazy" />
+              <div class="product-actions">
+                <button onclick="showToast('Adicionado ao carrinho!')" title="Adicionar ao carrinho"><i class="fas fa-shopping-bag"></i></button>
+                <button title="Favorito"><i class="far fa-heart"></i></button>
+              </div>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Skincare</span>
+              <h3>Creme Regenerador Noturno</h3>
+              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <div class="product-price">
+                <span class="price-current">€ 38,00</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+        <div class="text-center mt-32">
+          <a href="HTML/produtos.html" class="btn btn-primary">Ver Todos os Produtos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== SOBRE NÓS (snippet) ====== -->
+    <section class="section about-snippet">
+      <div class="container">
+        <div class="about-snippet-grid">
+          <div class="about-snippet-imgs" data-animate>
+            <img src="https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=500&auto=format&fit=crop&q=80" alt="Laboratório LUMIÈRE" class="img-main" />
+            <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=300&auto=format&fit=crop&q=80" alt="Ingredientes naturais" class="img-accent" />
+            <div class="about-badge-float">
+              <strong>15+</strong>
+              <span>Anos de Excelência</span>
+            </div>
+          </div>
+          <div class="about-snippet-text" data-animate>
+            <div class="section-label" style="justify-content:flex-start;"><span>Nossa História</span></div>
+            <h2 class="section-title" style="text-align:left;">A Arte da Beleza<br/>com Ciência e Alma</h2>
+            <p>Fundada em Lisboa em 2009, a LUMIÈRE nasceu da convicção de que a beleza é uma forma de arte. Combinamos ingredientes naturais de origem sustentável com formulações avançadas para criar produtos que nutrem, protegem e transformam.</p>
+            <p class="mt-16">Cada produto é desenvolvido por dermatologistas e testado dermatologicamente, garantindo eficácia sem comprometer a segurança ou o planeta.</p>
+            <div class="about-stats">
+              <div class="stat"><strong>50K+</strong><span>Clientes Satisfeitos</span></div>
+              <div class="stat"><strong>120+</strong><span>Produtos</span></div>
+              <div class="stat"><strong>30+</strong><span>Prémios</span></div>
+            </div>
+            <a href="HTML/sobre-nos.html" class="btn btn-primary mt-24">Conheça a Nossa História</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== POR QUÊ LUMIÈRE ====== -->
+    <section class="section features-section bg-accent">
+      <div class="container">
+        <div class="section-label"><span>Diferenciais</span></div>
+        <h2 class="section-title">Porquê Escolher LUMIÈRE?</h2>
+        <p class="section-subtitle">Compromisso com qualidade, sustentabilidade e a beleza de cada pessoa.</p>
+        <div class="features-grid">
+          <div class="feature-card" data-animate>
+            <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+            <h3>100% Natural</h3>
+            <p>Ingredientes cuidadosamente selecionados de fontes naturais e sustentáveis, livres de parabenos e sulfatos.</p>
+          </div>
+          <div class="feature-card" data-animate>
+            <div class="feature-icon"><i class="fas fa-flask"></i></div>
+            <h3>Testado Dermatologicamente</h3>
+            <p>Todos os produtos são testados por especialistas e aprovados para peles sensíveis.</p>
+          </div>
+          <div class="feature-card" data-animate>
+            <div class="feature-icon"><i class="fas fa-recycle"></i></div>
+            <h3>Embalagem Sustentável</h3>
+            <p>Compromisso com o ambiente: embalagens recicladas, recicláveis e produção com baixa pegada de carbono.</p>
+          </div>
+          <div class="feature-card" data-animate>
+            <div class="feature-icon"><i class="fas fa-heart"></i></div>
+            <h3>Cruelty Free</h3>
+            <p>Nunca testamos em animais. Certificados pela PETA e Leaping Bunny, porque a beleza não deve custar sofrimento.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== TESTEMUNHOS ====== -->
+    <section class="section testimonials-section">
+      <div class="container">
+        <div class="section-label"><span>Depoimentos</span></div>
+        <h2 class="section-title">O que Dizem as Nossas Clientes</h2>
+        <p class="section-subtitle">Mais de 50.000 clientes confiam em LUMIÈRE para cuidar da sua beleza diariamente.</p>
+        <div class="testimonials-grid">
+          <div class="testimonial-card" data-animate>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"O Sérum Vitamina C transformou a minha pele em apenas 3 semanas. Manchas reduzidas, pele luminosa — simplesmente incrível!"</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&auto=format&fit=crop&q=80" alt="Ana Sofia M." />
+              <div>
+                <strong>Ana Sofia M.</strong>
+                <span>Lisboa, Portugal</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card featured" data-animate>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Finalmente encontrei uma marca que cumpre o que promete! O creme noturno é o meu segredo de beleza. A minha pele acordou renovada desde o primeiro uso."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&auto=format&fit=crop&q=80" alt="Maria João F." />
+              <div>
+                <strong>Maria João F.</strong>
+                <span>Porto, Portugal</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card" data-animate>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"A paleta de sombras é de uma qualidade extraordinária. Cores vivas, longa durabilidade e a embalagem é lindíssima. Já comprei 3 vezes!"</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&auto=format&fit=crop&q=80" alt="Beatriz S." />
+              <div>
+                <strong>Beatriz S.</strong>
+                <span>Braga, Portugal</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-32">
+          <a href="HTML/testemunhos.html" class="btn btn-outline">Ver Todos os Testemunhos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== GALERIA INSTAGRAM ====== -->
+    <section class="insta-section">
+      <div class="container">
+        <div class="insta-header">
+          <div>
+            <h2>Siga-nos no Instagram</h2>
+            <p>@lumiere.cosmetics</p>
+          </div>
+          <a href="HTML/galeria.html" class="btn btn-outline btn-sm">Ver Galeria</a>
+        </div>
+        <div class="insta-grid">
+          <a href="HTML/galeria.html" class="insta-img"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=300&h=300&auto=format&fit=crop&q=80" alt="LUMIÈRE Instagram 1" loading="lazy"/><div class="insta-hover"><i class="fab fa-instagram"></i></div></a>
+          <a href="HTML/galeria.html" class="insta-img"><img src="https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=300&h=300&auto=format&fit=crop&q=80" alt="LUMIÈRE Instagram 2" loading="lazy"/><div class="insta-hover"><i class="fab fa-instagram"></i></div></a>
+          <a href="HTML/galeria.html" class="insta-img"><img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=300&h=300&auto=format&fit=crop&q=80" alt="LUMIÈRE Instagram 3" loading="lazy"/><div class="insta-hover"><i class="fab fa-instagram"></i></div></a>
+          <a href="HTML/galeria.html" class="insta-img"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=300&h=300&auto=format&fit=crop&q=80" alt="LUMIÈRE Instagram 4" loading="lazy"/><div class="insta-hover"><i class="fab fa-instagram"></i></div></a>
+          <a href="HTML/galeria.html" class="insta-img"><img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=300&h=300&auto=format&fit=crop&q=80" alt="LUMIÈRE Instagram 5" loading="lazy"/><div class="insta-hover"><i class="fab fa-instagram"></i></div></a>
+          <a href="HTML/galeria.html" class="insta-img"><img src="https://images.unsplash.com/photo-1586495777744-4e6232bf2177?w=300&h=300&auto=format&fit=crop&q=80" alt="LUMIÈRE Instagram 6" loading="lazy"/><div class="insta-hover"><i class="fab fa-instagram"></i></div></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== NEWSLETTER CTA ====== -->
+    <section class="newsletter-banner">
+      <div class="container">
+        <div class="newsletter-banner-content">
+          <div class="newsletter-banner-text">
+            <h2>Receba 15% de Desconto</h2>
+            <p>Subscreva a nossa newsletter e receba ofertas exclusivas, novidades e dicas de beleza diretamente na sua caixa de entrada.</p>
+          </div>
+          <form class="newsletter-banner-form" id="homeBannerForm">
+            <input type="email" placeholder="O seu e-mail..." required aria-label="E-mail para newsletter" />
+            <button type="submit" class="btn btn-gold">Subscrever <i class="fas fa-arrow-right"></i></button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo">LUMIÈRE</span>
+          <span class="sub">Cosmetics &amp; Beauty</span>
+          <p>Desde 2009 em Lisboa, criamos produtos de beleza premium que combinam ciência e natureza para realçar a beleza de cada pessoa.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="HTML/sobre-nos.html">Sobre Nós</a></li>
+            <li><a href="HTML/blog.html">Blog</a></li>
+            <li><a href="HTML/galeria.html">Galeria</a></li>
+            <li><a href="HTML/testemunhos.html">Testemunhos</a></li>
+            <li><a href="HTML/contactos.html">Contactos</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Informação</h4>
+          <ul>
+            <li><a href="HTML/faq.html">FAQ</a></li>
+            <li><a href="HTML/politica-privacidade.html">Política de Privacidade</a></li>
+            <li><a href="HTML/termos-condicoes.html">Termos e Condições</a></li>
+            <li><a href="HTML/mapa-site.html">Mapa do Site</a></li>
+            <li><a href="HTML/newsletter.html">Newsletter</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Newsletter</h4>
+          <p style="font-size:.85rem;margin-bottom:16px;line-height:1.7;">Seja a primeira a saber das novidades e receba ofertas exclusivas.</p>
+          <form class="footer-newsletter-form">
+            <input type="email" placeholder="O seu e-mail" required />
+            <button type="submit">Subscrever</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 LUMIÈRE Cosmetics. Todos os direitos reservados.</span>
+        <div class="footer-bottom-links">
+          <a href="HTML/politica-privacidade.html">Privacidade</a>
+          <a href="HTML/termos-condicoes.html">Termos</a>
+          <a href="HTML/mapa-site.html">Mapa do Site</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Voltar ao topo"><i class="fas fa-arrow-up"></i></button>
+  <div class="toast" role="alert" aria-live="polite"></div>
+
+  <script src="JS/main.js"></script>
+  <script src="JS/home.js"></script>
+</body>
+</html>
